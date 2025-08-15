@@ -32,7 +32,7 @@
 
 ## 📫 Contato
 
-📧 **Email:**i009873214@gmail.com   
+📧 **Email:**lucasw.s018gmail.com 
 
 ---
 
