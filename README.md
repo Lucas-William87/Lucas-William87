@@ -12,7 +12,7 @@
 
 ---
 
-## 🚀 Tecnologias que pratico
+## 🚀 Tecnologias que eu pratico
 
 <p align="left">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="50" height="50"/>
